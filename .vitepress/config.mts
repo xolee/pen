@@ -8,6 +8,7 @@ export default defineConfig({
   cleanUrls: true,
   srcDir: "./src",
   outDir: "./dist",
+  lastUpdated: true,
   themeConfig: {
     // https://vitepress.dev/reference/default-theme-config
     nav: [
@@ -21,7 +22,9 @@ export default defineConfig({
     socialLinks: [
       { icon: 'github', link: 'https://github.com/vuejs/vitepress' }
     ],
-    lastUpdated: true,
+    lastUpdated: {
+      text: '最后更新于',
+    }
   },
   vite: {
     plugins: [
